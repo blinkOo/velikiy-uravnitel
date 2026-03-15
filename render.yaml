@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: velikiy-uravnitel
+    runtime: docker
+    dockerfilePath: ./pocketbase/Dockerfile
+    disk:
+      name: pb-data
+      mountPath: /pb/pb_data
+      sizeGB: 1
+    envVars:
+      - key: VITE_PB_URL
+        value: ""
+    plan: free
